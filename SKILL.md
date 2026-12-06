@@ -10,7 +10,7 @@ Input tipico: un testo inviato da un docente + foto (a volte video, PDF, .docx, 
 
 Output, **sempre tutti**, salvo richiesta diversa:
 
-1. **Carosello Instagram 4:5** (1080×1350), 3 slide di default (2–6 se richiesto)
+1. **Carosello Instagram 4:5** (1080×1350), numero di slide libero (vedi «Quante slide»)
 2. **Banner sito** 2000×700, **sempre con un elemento grafico del Marconi** (vedi «Banner»)
 3. **Didascalia Instagram** con **5 hashtag** e firma finale (vedi «Didascalia»)
 4. **Articolo per il sito**
@@ -18,7 +18,9 @@ Output, **sempre tutti**, salvo richiesta diversa:
 
 ## Regola d'oro: ogni post ha un layout diverso
 
-I post devono riconoscersi subito come «del Marconi» (palette, forme a tessera, logo, font) ma **non devono mai sembrare uguali**: chi scorre il profilo non deve vedere due caroselli di fila con la stessa impaginazione.
+**Non esiste più uno schema fisso di post**: niente più «sfondo chiaro + due quadrati giallo e azzurro in alto a destra» ripetuto su ogni post. Ogni post deve essere diverso dagli altri, altrimenti il profilo diventa monotono. Resta sempre uguale solo l'**identità del Marconi** (vedi «Identità obbligatoria»): loghi, colori, forme, font.
+
+I post devono riconoscersi subito come «del Marconi» ma **non devono mai sembrare uguali**: chi scorre il profilo non deve vedere due caroselli di fila con la stessa impaginazione, lo stesso sfondo o le stesse forme decorative.
 
 - Ogni post usa una **combinazione nuova** di layout: copertina + slide interne + chiusura + banner.
 - **La copertina non ripete nessuna delle copertine degli ultimi 3 post**; slide interne, chiusura e banner non ripetono quelli del post precedente.
@@ -37,6 +39,25 @@ Storico iniziale (post già pubblicati, dal più vecchio):
 | Educazione finanziaria (UniVR) | C1 | I1 | F1 | B1 | verde |
 | NoPanicSim (AOUI) | C5 | I2 | I4 | B2 | fucsia |
 | Museo Africano (3CI/3BI) | C2 | I4 | F1 | B3 | bordeaux |
+| Marconi Wrapped 2026 (10 slide) | W1 | W2–W9 | WF | B7 | multicolore su fondo scuro |
+
+## Identità obbligatoria
+
+Il layout cambia a ogni post. Questi elementi invece ci sono **sempre**:
+- **Logo L.T. MARCONI verona** in ogni post, in copertina e/o nel footer, nella versione chiara o scura adatta allo sfondo.
+- **Logo Marconi Media Lab**, piccolo, almeno nell'ultima slide e nel banner (vedi «Logo Media Lab»).
+- **Solo i colori ufficiali** (tabella «Colori ufficiali»), più neutri chiari o scuri per gli sfondi.
+- **Almeno un segno grafico del Marconi**, scelto ogni volta diverso: forma a tessera, icone degli indirizzi, fila di tessere, logo scaletta, foto della scuola, aloni o blocchi nei colori degli indirizzi. Le due tessere gialla e azzurra in angolo sono solo una delle opzioni: mai in due post di fila.
+- **Font**: Montserrat come base. Un font diverso per i titoli è ammesso se il post lo richiede, purché leggibile.
+
+## Quante slide
+
+Non ci sono 3 slide fisse: decidi tu in base al materiale.
+- 1 slide per un avviso o una notizia semplice.
+- 2–4 slide per un evento normale.
+- 5–10 slide per racconti lunghi o format speciali (es. Wrapped di fine anno).
+
+Ogni slide deve aggiungere qualcosa: niente slide di riempimento. Se l'utente chiede un numero preciso, vale il suo.
 
 ## Flusso
 
@@ -78,7 +99,7 @@ Un solo accento per post, legato al tema; ruota rispetto al post precedente.
 ### Forme e tipografia
 - **Font**: Montserrat (Google Fonts) 500–900, titoli 900 con letter-spacing negativo. Montserrat c'è anche in Figma. I font del brand kit (`assets/fonts/`: Berlin Sans FB, Franklin Gothic Demi Cond) servono per presentazioni e documenti, non per il canvas.
 - **Forma "tessera"** (dal logo): un angolo quasi retto + angoli molto arrotondati, es. `border-radius: 24px 130px 130px 0`. Per forme, card, angoli delle foto.
-- **Firma grafica**: due tessere (gialla `#F9BD28` e azzurra `#1E9DC8`) nell'angolo in alto a destra, in parte fuori bordo. Sempre presenti, ma la posizione può cambiare (in alto a destra, oppure in basso a sinistra nei layout dove l'alto è occupato da una foto piena).
+- **Firma grafica**: non è più fissa. Le due tessere (gialla `#F9BD28` e azzurra `#1E9DC8`) in angolo sono solo una delle firme possibili. Alternale con le altre (icone degli indirizzi, fila di tessere, logo scaletta, forma tessera sulle foto, aloni colorati…) e non usare la stessa firma in due post di fila.
 - **Vietato**: la scaletta colorata del logo usata come fascia decorativa in basso; gradienti; emoji nelle grafiche; testo sopra i volti; loghi "I.T.I." (il nome attuale è L.T. / Liceo Tecnologico).
 - Margini 80 px (carosello), 120–200 px (banner); footer a 56 px dal fondo; testo minimo 23 px su 1080.
 
@@ -192,7 +213,7 @@ Ogni layout è una combinazione di cinque scelte. Per costruirne uno nuovo, pren
 - **Foto**: inquadra i soggetti, niente teste tagliate, niente testo sopra i volti; testo su foto solo con velatura piatta o su riquadro.
 - **Aria**: niente elementi che toccano il bordo per caso; se escono dal bordo, devono uscire chiaramente (≥ 60 px).
 - **Coerenza nel carosello**: stesso margine, stessa posizione del footer e dei loghi in tutte le slide; composizione diversa slide per slide.
-- **Marca**: tessere gialla e azzurra, logo L.T. in copertina o footer, logo Media Lab nell'ultima slide.
+- **Marca**: logo L.T. in copertina o footer, logo Media Lab nell'ultima slide, almeno un segno grafico del Marconi (vedi «Identità obbligatoria»).
 - **Niente decorazioni senza funzione**: ogni forma deve guidare l'occhio o contenere qualcosa.
 
 ### 4. Registra il layout nuovo
@@ -217,9 +238,7 @@ Così il post successivo lo trova nello storico e non lo ripete.
 <style>body{margin:0}</style>
 </helmet>
 <div style="width: 1080px; height: 1350px; position: relative; overflow: hidden; background: #ECECEC; font-family: 'Montserrat', sans-serif; color: #404040">
-<div aria-hidden="true" style="position: absolute; top: -90px; right: 150px; width: 260px; height: 260px; background: #F9BD28; border-radius: 24px 120px 120px 0"></div>
-<div aria-hidden="true" style="position: absolute; top: 70px; right: -70px; width: 280px; height: 280px; background: #1E9DC8; border-radius: 24px 130px 130px 0"></div>
-<!-- contenuti del layout -->
+<!-- contenuti del layout: sfondo, forme e firma grafica cambiano a ogni post -->
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#A72F4A"},"$preview":{"width":1080,"height":1350}}'>
@@ -231,7 +250,7 @@ renderVals() { return { accent: this.props.accent ?? '#A72F4A' }; }
 </html>
 ```
 - Il primo `<div style="width: …">` è la radice dell'artboard: lo script di export lo usa come frame Figma, quindi tienilo così.
-- Controlla a calcolo (non con screenshot) che titoli e pill non tocchino le forme in alto a destra (circa x > 670, y < 350) né il footer.
+- Controlla a calcolo (non con screenshot) che titoli e pill non tocchino le forme decorative né il footer.
 - Logo Media Lab nella slide finale, es. nel footer: `<img src="/_blob/<id medialab_rotondo_nero>" alt="Marconi Media Lab" style="height: 80px; width: auto; display: block">`.
 - Foto: `object-fit: cover` con `object-position` scelto per non tagliare i volti.
 
